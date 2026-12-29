@@ -1,0 +1,12 @@
+{
+ "name": "tecraft",
+ "version": "2.6.0",
+ "description": "Tecraft - guia de craft do Terraria (projeto de fa, gratuito e offline)",
+ "main": "app/main.js",
+ "license": "ISC",
+ "devDependencies": {
+  "@electron/packager": "^18.4.4",
+  "electron": "^33.4.11"
+ },
+ "author": "Sizinn (projeto de fa)"
+}
